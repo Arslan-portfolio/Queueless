@@ -1,16 +1,108 @@
-# React + Vite
+# Queueless – Smart Queue Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A web-based queue management system designed to simplify customer waiting and service management through digital tokens.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Queueless helps organizations manage queues efficiently. Users can generate tokens, track their queue status, and manage their service requests. Administrators can monitor queues, serve customers, and manage system settings.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### User Features
+- User registration and login
+- Generate digital queue tokens
+- View personal tokens
+- Track token status
+- Cancel tokens
 
-## Expanding the Oxlint configuration
+### Admin Features
+- Admin dashboard
+- View and manage queues
+- Serve the next customer
+- Complete queue tokens
+- Manage users
+- Configure queue settings
+- View dashboard statistics
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+
+**Frontend**
+- React.js
+- Vite
+- React Router
+- Lucide React
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+
+## Project Structure
+
+```text
+Queueless/
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── backend/
+│       │   ├── config/
+│       │   ├── controllers/
+│       │   ├── middleware/
+│       │   ├── models/
+│       │   ├── routes/
+│       │   └── server.js
+│       ├── context/
+│       ├── pages/
+│       ├── services/
+│       └── App.jsx
+├── package.json
+└── README.md
+```
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Arslan-portfolio/Queueless.git
+```
+
+2. Open the project folder:
+
+```bash
+cd Queueless
+```
+
+3. Install frontend dependencies:
+
+```bash
+npm install
+```
+
+4. Configure backend environment variables in the backend `.env` file.
+
+5. Install backend dependencies from the backend directory:
+
+```bash
+cd frontend/src/backend
+npm install
+```
+
+6. Start the backend and frontend using their respective start scripts.
+
+## Security
+
+- Environment variables are used for sensitive configuration.
+- Secret keys and database credentials should never be committed to GitHub.
+
+## Developer
+
+**Arslan Toor**
+
+GitHub: [Arslan-portfolio](https://github.com/Arslan-portfolio)
+
+---
+
+*Queueless – Making queue management smarter and simpler.*
